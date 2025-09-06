@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joshua Cantres • REALTOR®</title>
+    <meta name="description" content="Real estate made simple—metro to rural. Joshua Cantres, REALTOR® serving Chicago and Northwest Suburbs." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3l9 8h-3v10H6V11H3l9-8z' fill='%23000000'/%3E%3C/svg%3E" />
+    <!-- Tailwind CSS (no build) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Tailwind config (optional tweaks)
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"] },
+          }
+        },
+        darkMode: "class"
+      };
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      /* Smooth card shadows */
+      .card { border-radius: 1rem; box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08); }
+      .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.7); }
+      .dark .glass { background: rgba(2,6,23,0.6); }
+    </style>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 border-b border-slate-200/70 dark:border-slate-800/70 glass">
+      <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+        <a href="#home" class="flex items-center gap-2 font-semibold tracking-tight">
+          <i data-lucide="building-2" class="w-5 h-5"></i>
+          <span>Joshua Cantres • REALTOR®</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#about" class="hover:opacity-80">About</a>
+          <a href="#faq" class="hover:opacity-80">Buyer FAQ</a>
+          <a href="#faq" class="hover:opacity-80">Seller FAQ</a>
+          <a href="#faq" class="hover:opacity-80">Renter FAQ</a>
+          <a href="#contact" class="hover:opacity-80">Contact</a>
+          <a href="#newsletter" class="hover:opacity-80">Newsletter</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" aria-label="Toggle theme" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="moon" class="w-5 h-5"></i>
+          </button>
+          <a href="#contact" class="inline-flex items-center px-4 py-2 rounded-2xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 text-sm font-semibold">
+            Work with me
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="relative">
+      <div class="absolute inset-0 -z-10 bg-[url('https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center"></div>
+      <div class="absolute inset-0 -z-0 bg-gradient-to-b from-white/70 via-white/80 to-white dark:from-slate-950/60 dark:via-slate-950/70 dark:to-slate-950"></div>
+      <div class="mx-auto max-w-6xl px-4 py-24 md:py-36">
+        <div class="max-w-2xl">
+          <p class="text-xs uppercase tracking-[0.2em] text-slate-700 dark:text-slate-300">Metro • Suburbs • Rural</p>
+          <h1 class="mt-2 text-4xl md:text-6xl font-extrabold leading-tight">
+            Real estate, made simple—where you want to live.
+          </h1>
+          <p class="mt-4 text-lg md:text-xl text-slate-700 dark:text-slate-300">
+            I help buyers, sellers, and renters move smoothly through Chicago and beyond. Local expertise, data‑driven strategy, and responsive care.
+          </p>
+          <p class="mt-3 italic font-medium">“Put My Experience, Knowledge, Service and Professionalism to work for you!”</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center px-5 py-3 rounded-2xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-semibold">Book a consult</a>
+            <a href="#faq" class="inline-flex items-center px-5 py-3 rounded-2xl border border-slate-300 dark:border-slate-700 font-semibold">Browse FAQs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-6xl px-4 py-16">
+      <div class="grid md:grid-cols-5 gap-8 items-start">
+        <div class="md:col-span-2">
+          <div class="card overflow-hidden">
+            <img
+              src="https://illusions.zenlist.com/profile/ZF5q42aIuxUvB-zErZDJD/1705540142"
+              alt="Headshot of Joshua Cantres"
+              class="h-72 w-full object-cover" />
+            <div class="p-4 text-sm text-slate-600 dark:text-slate-300">
+              Licensed REALTOR® • Member, Local MLS
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-3">
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight">About Me</h2>
+          <p class="mt-4 text-slate-700 dark:text-slate-300">
+            Hi, I’m <span class="font-semibold">Joshua Cantres</span>. I combine neighborhood knowledge with sharp marketing and negotiation to help clients succeed in city, suburban, and rural markets. From first‑time buyers to seasoned investors, my approach is transparent, energetic, and results‑driven.
+          </p>
+          <ul class="mt-6 grid sm:grid-cols-2 gap-4 text-sm">
+            <li class="flex items-start gap-3"><i data-lucide="home" class="w-5 h-5 mt-0.5"></i> Buyer & seller representation</li>
+            <li class="flex items-start gap-3"><i data-lucide="key-round" class="w-5 h-5 mt-0.5"></i> Rentals & tenant placement</li>
+            <li class="flex items-start gap-3"><i data-lucide="users" class="w-5 h-5 mt-0.5"></i> Investors & small multi‑family</li>
+            <li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-5 h-5 mt-0.5"></i> Metro • Suburbs • Rural properties</li>
+          </ul>
+
+          <div class="mt-8">
+            <h3 class="text-xl font-semibold">Market Areas</h3>
+            <div class="mt-3 grid sm:grid-cols-2 gap-4 text-sm">
+              <div>
+                <p class="font-medium">City Neighborhoods</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-300">
+                  Albany Park, Lincoln Park, Lincoln Square, Logan Square, Wicker Park, West Town, Humboldt Park, Edgebrook, Rogers Park, Oak Park
+                </p>
+              </div>
+              <div>
+                <p class="font-medium">Northwest Suburbs</p>
+                <p class="mt-1 text-slate-700 dark:text-slate-300">
+                  Des Plaines, Mt. Prospect, Arlington Heights, Evanston, Elgin, Round Lake
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section id="faq" class="bg-slate-50 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight">FAQs</h2>
+        <p class="mt-2 text-slate-700 dark:text-slate-300">Quick answers for buyers, sellers, and renters.</p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <!-- Buyers -->
+          <div class="card p-6">
+            <h3 class="text-lg font-semibold">Buyer FAQ</h3>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">How do I start the buying process?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Get pre‑approved with a reputable lender, define your budget and must‑haves, then we’ll tour homes. I provide comps and strategy before offers.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">What costs should I expect?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Typical costs include earnest money, inspection, appraisal, closing costs, and reserves. I’ll outline your numbers up front so surprises are minimized.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">How long does closing take?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">With financing, 30–45 days is common. Cash can close faster. Timelines vary by property type and lender.</p>
+            </details>
+          </div>
+
+          <!-- Sellers -->
+          <div class="card p-6">
+            <h3 class="text-lg font-semibold">Seller FAQ</h3>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">How do we price my home?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">I complete a comparative market analysis (CMA) and align pricing with your goals and local demand to maximize exposure and offers.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">Do I need to stage?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Staging and light updates (paint, fixtures, curb appeal) typically improve photos and results. I can coordinate vendors.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">What’s your marketing plan?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Pro photography, floor plans, social + email campaigns, targeted ads, and smart scheduling for open houses and broker tours.</p>
+            </details>
+          </div>
+
+          <!-- Renters -->
+          <div class="card p-6">
+            <h3 class="text-lg font-semibold">Renter FAQ</h3>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">What do landlords typically require?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Completed application, credit/background check, income verification, and move‑in fees or deposits. I’ll prep you so approvals move quickly.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">Do you help outside the city?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Yes—metro, suburban, and rural rentals are all in scope. I’ll tailor the search to commute, schools, land size, and more.</p>
+            </details>
+            <details class="mt-4 group">
+              <summary class="cursor-pointer font-medium">What’s your fee?</summary>
+              <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">It varies by property and market norms. I’ll disclose any fees up front and often negotiate landlord‑paid commissions.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-6xl px-4 py-16">
+      <div class="grid md:grid-cols-5 gap-8">
+        <div class="md:col-span-2">
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Contact</h2>
+          <p class="mt-3 text-slate-700 dark:text-slate-300">Ready to talk? Reach out any time—calls, text, or email. I respond fast.</p>
+          <div class="mt-6 space-y-3 text-sm">
+            <p class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> <a href="tel:+1-224-567-1133" class="underline-offset-2 hover:underline">(224) 567‑1133</a></p>
+            <p class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> <a href="mailto:joshua@yourhomegroupchi.com" class="underline-offset-2 hover:underline">joshua@yourhomegroupchi.com</a></p>
+            <p class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Chicago, IL • Serving metro & rural Illinois</p>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a aria-label="Instagram" href="https://www.instagram.com/jcthepeoplesrealtor/" target="_blank" rel="noopener" class="hover:opacity-80"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+            <a aria-label="Facebook" href="https://www.facebook.com/joshua.cantres10" target="_blank" rel="noopener" class="hover:opacity-80"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+            <a aria-label="LinkedIn" href="#" class="hover:opacity-80"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+          </div>
+          <p class="mt-6 text-xs text-slate-500 dark:text-slate-400">Brokerage compliance line here if required. Equal Housing Opportunity.</p>
+        </div>
+        <div class="md:col-span-3">
+          <div class="card p-6">
+            <h3 class="text-lg font-semibold">Send a message</h3>
+            <!-- Simple mailto fallback form -->
+            <form action="mailto:joshua@yourhomegroupchi.com" method="post" enctype="text/plain" class="mt-4 space-y-4">
+              <div class="grid md:grid-cols-2 gap-4">
+                <input class="w-full rounded-md border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-slate-900 px-3 py-2" placeholder="Your name" name="name" required />
+                <input class="w-full rounded-md border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-slate-900 px-3 py-2" placeholder="Email" type="email" name="email" required />
+              </div>
+              <input class="w-full rounded-md border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-slate-900 px-3 py-2" placeholder="Phone (optional)" name="phone" />
+              <textarea class="w-full rounded-md border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-slate-900 px-3 py-2" placeholder="How can I help?" rows="5" name="message" required></textarea>
+              <button type="submit" class="inline-flex items-center px-4 py-2 rounded-2xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-semibold">
+                <span class="inline-block mr-2">Send</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+            </form>
+            <p class="mt-3 text-xs text-slate-500 dark:text-slate-400">Prefer a hosted form (no mail client pop-up)? See README to connect Formspree or Airtable Forms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="bg-slate-50 dark:bg-slate-900/40 border-t border-slate-200 dark:border-slate-800">
+      <div class="mx-auto max-w-6xl px-4 py-16">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Subscribe for market updates</h2>
+            <p class="mt-3 text-slate-700 dark:text-slate-300">Monthly insights on pricing, trends, and smart moves—city to country.</p>
+          </div>
+          <div class="card p-6">
+            <!-- MAILCHIMP EMBED: replace placeholders in 'action' and hidden input name -->
+            <form action="https://<dc>.list-manage.com/subscribe/post?u=<U>&id=<ID>&f_id=<F>" method="post" target="_blank" novalidate class="flex flex-col sm:flex-row gap-3 relative">
+              <input type="email" name="EMAIL" class="flex-1 rounded-md border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-slate-900 px-3 py-2" placeholder="you@email.com" aria-label="Email address" required />
+              <div aria-hidden="true" class="absolute left-[-5000px]">
+                <input type="text" name="b_<U>_<ID>" tabindex="-1" value="" />
+              </div>
+              <button type="submit" class="inline-flex items-center px-4 py-2 rounded-2xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-semibold">Sign up</button>
+            </form>
+            <p class="mt-3 text-xs text-slate-500 dark:text-slate-400">In Mailchimp: Audience → Signup forms → Embedded forms. Copy the <code>action</code> URL and paste here (replace &lt;dc&gt;, &lt;U&gt;, &lt;ID&gt;, &lt;F&gt;). Update the hidden input name to match your <code>u</code> and <code>id</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800">
+      <div class="mx-auto max-w-6xl px-4 py-10 text-sm flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>© <span id="year"></span> Joshua Cantres. All rights reserved.</p>
+        <p class="text-slate-600 dark:text-slate-400">Equal Housing Opportunity • Fair Housing Compliant</p>
+      </div>
+    </footer>
+
+    <script>
+      // Icons
+      lucide.createIcons();
+
+      // Theme toggle with persistence
+      const themeToggle = document.getElementById("themeToggle");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const savedTheme = localStorage.getItem("theme");
+      const root = document.documentElement;
+      const setTheme = (mode) => {
+        if (mode === "dark") root.classList.add("dark"); else root.classList.remove("dark");
+        localStorage.setItem("theme", mode);
+        themeToggle.innerHTML = "";
+        const icon = document.createElement("i");
+        icon.setAttribute("data-lucide", mode === "dark" ? "sun" : "moon");
+        icon.className = "w-5 h-5";
+        themeToggle.appendChild(icon);
+        lucide.createIcons();
+      };
+      setTheme(savedTheme || (prefersDark ? "dark" : "light"));
+      themeToggle.addEventListener("click", () => setTheme(root.classList.contains("dark") ? "light" : "dark"));
+
+      // Year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
